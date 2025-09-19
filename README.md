@@ -1,0 +1,5 @@
+A1 = int(input("Digite um valor:"))
+Dob = (A1*2)
+Trip = (A1*3)
+Raiz = A1 ** (0.5)
+print (f"O dobro de {A1} é {Dob}.\nO triplo de {A1} é {Trip}. \nA raiz quadrada de {A1} é {Raiz}.")
